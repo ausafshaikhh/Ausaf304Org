@@ -1,0 +1,13 @@
+<template>
+    <lightning-card title="WireAndImperative">
+        <div class="slds-m-around_medium">
+            <p>{account.name}</p>
+            <p>{account.phone}</p>
+        </div>
+        <div class="slds-m-around_medium">
+            <lightning-input type="text" label="Phone" value={phone} onchange={handlePhoneChange}>
+            </lightning-input>
+            <lightning-button label="Update Account" value={account.id} onclick={handleClick}></lightning-button>
+        </div>
+    </lightning-card>
+</template>

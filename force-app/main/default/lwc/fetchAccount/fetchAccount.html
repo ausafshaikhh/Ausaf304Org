@@ -1,0 +1,16 @@
+<template>
+    <lightning-card title="Fetch Account" icon-name="standard:account">
+        <div class="slds-m-around_medium">
+            <template for:each={data} for:item="data">
+                <div key={data.Id} class="slds-box slds-box_x-small slds-box_boundary">
+                
+                    <p>{data.Name} </p>
+                    <p>{data.Phone} </p>
+                    <p>{data.Website}</p>
+                    <p>{data.Industry}</p>
+                
+                </div>
+            </template>
+        </div>
+    </lightning-card>
+</template>

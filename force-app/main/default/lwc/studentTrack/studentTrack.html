@@ -1,0 +1,13 @@
+<template>
+    <lightning-card title="Change Student Score">
+        <div class="slds-m-around_medium">
+            <div>
+            <lightning-formatted-text value={student.name}></lightning-formatted-text>
+            </div>
+            <div>
+            <lightning-formatted-number value={student.score}></lightning-formatted-number>
+            </div>
+            <lightning-button label="Update" onclick={handleChange}></lightning-button>
+        </div>
+    </lightning-card>
+</template>
